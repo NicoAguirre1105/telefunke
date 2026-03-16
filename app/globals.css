@@ -1,10 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --primary: #8E1616;
+  --primary: #c10e0e;
   --secondary: #1D1616;
   --accent: #D84040;
-  --white: #EEEEEE;
+  --background: #ffe9d1;
+  --base: #EEEEEE;
 }
 
 /* @media (prefers-color-scheme: dark) {

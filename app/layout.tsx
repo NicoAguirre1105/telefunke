@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Telefunke",
-  description: "gestiona tus partidas de Telefunke de manera sencilla y sin vueltas.",
+  description: "Gestiona tus partidas de Telefunke de manera sencilla y sin vueltas.",
 };
 
 const afacad = Afacad({
@@ -19,7 +19,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body
-        className={afacad.className}
+        className={`${afacad.className} bg-(--background)`}
       >
         {children}
       </body>
