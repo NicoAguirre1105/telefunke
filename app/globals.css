@@ -8,6 +8,24 @@
   --base: #EEEEEE;
 }
 
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+.icon {
+  @apply cursor-pointer transition-[scale] duration-200 hover:scale-130;
+}
+
 /* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;

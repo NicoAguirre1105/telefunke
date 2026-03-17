@@ -13,7 +13,7 @@ export default function Button({
     "cursor-pointer hover:scale-105 trasition-[scale] duration-200";
 
   const variants = {
-    primary: "bg-(--primary) text-(--base) hover:opacity-85",
+    primary: "bg-(--primary) text-(--base)",
     secondary: "bg-(--base) text-(--primary) border-3 border-(--primary)",
     danger: "bg-red-600 text-white hover:bg-red-700",
     outline: "border border-gray-400 text-gray-800 hover:bg-gray-100",
